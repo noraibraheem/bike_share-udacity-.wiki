@@ -21,7 +21,8 @@ The Chicago and New York City files also have the following two columns:
     Gender
     Birth Year
 
-![[Data for the first 10 rides in the new_york_city.csv file Close]](https://camo.githubusercontent.com/41881f382ee96c3c620959226afbfc26aa29009c356a6a4b29ba49d2a5314d42/68747470733a2f2f766964656f2e756461636974792d646174612e636f6d2f746f706865722f323031382f4d617263682f35616137373164635f6e79632d646174612f6e79632d646174612e706e67)
+(https://camo.githubusercontent.com/41881f382ee96c3c620959226afbfc26aa29009c356a6a4b29ba49d2a5314d42/68747470733a2f2f766964656f2e756461636974792d646174612e636f6d2f746f706865722f323031382f4d617263682f35616137373164635f6e79632d646174612f6e79632d646174612e706e67)
+![[Data for the first 10 rides in the new_york_city.csv file Close]]
 
 # Statistics Computed
 ***
